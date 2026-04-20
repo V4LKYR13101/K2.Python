@@ -1,0 +1,7 @@
+numpy
+sounddevice
+openai-whisper
+cryptography
+websockets
+resemblyzer
+rich

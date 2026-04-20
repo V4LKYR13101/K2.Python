@@ -1,0 +1,38 @@
+# K2 Python Agent
+
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# .NET build artifacts
+bin/
+obj/
+
+# Runtime / local files
+*.pem
+*.log
+device_token.json
+k2_settings.json
+sessions/
+speakers/
+gateway_debug.log

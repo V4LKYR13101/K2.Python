@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "k2-agent"
+version = "2026.4.20"
+description = "K2 — OpenClaw Autonomous Agent / Voice Chat Client"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "K2 Team" }]
+
+dependencies = [
+    "numpy",
+    "sounddevice",
+    "openai-whisper",
+    "cryptography",
+    "websockets",
+    "resemblyzer",
+    "rich",
+]
+
+[project.scripts]
+k2 = "main:cli_entry"
+
+[tool.setuptools]
+py-modules = [
+    "main",
+    "config",
+    "audio",
+    "device",
+    "gateway",
+    "orb",
+    "speakers",
+    "session_store",
+    "session_picker",
+]
+packages = ["tools"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json"]
